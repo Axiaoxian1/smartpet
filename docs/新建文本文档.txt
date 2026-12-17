@@ -1,0 +1,12 @@
+# Project Context
+
+- MCU: STM32F103C8T6
+- Core: Cortex-M0+ @ 72MHz
+- Flash/RAM: 128KB / 36KB
+- SDK: STM32CubeG0 v1.6.0
+- IDE: Keil MDK 5.38
+- 引脚表:
+  - UART1 TX: PA9, RX: PA10, 115200
+  - I2C1 SCL: PB6, SDA: PB7
+  - LED: PC13
+- 验证手段: 串口日志 + 逻辑分析仪 + J-Link
